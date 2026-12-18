@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore web development, software development services from Manasvi Infotech.">
+  <meta name="theme-color" content="#103456">
+  <title>Services | Manasvi Infotech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Manasvi Infotech home">
+      <span class="brand-mark">M</span>
+      <span>MANASVI INFOTECH<small>TECHNOLOGY • INNOVATION • GROWTH</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About Us</a>
+      <a href="services.html" data-page="services.html">Services</a>
+      <a href="careers.html" data-page="careers.html">Careers</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Let's Talk</a>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="container"><h1>Our Services</h1><p>Digital capabilities to help you build, improve and maintain your business technology.</p></div></section>
+<section class="section"><div class="container content-copy">
+  <div class="service-detail" id="web"><div class="card-icon">⌘</div><div><h2>Web Development</h2><p>We create responsive, accessible and user-friendly websites that help businesses communicate clearly online. Our work can include website structure, frontend development, responsive layouts, performance-conscious implementation and ongoing improvements.</p></div></div>
+  <div class="service-detail" id="software"><div class="card-icon">▣</div><div><h2>Software Development</h2><p>We help translate business requirements into custom software solutions. This can include planning application features, building workflows, integrating systems, developing APIs and improving existing applications.</p></div></div>
+  <div class="notice">Every project is different. Contact us to discuss your requirements, scope, timeline and the right technical approach.</div>
+</div></section>
+<section class="section section-soft"><div class="container"><div class="cta-band"><div><h2>Looking for a technology partner?</h2><p>Share your requirements and let's explore the next steps.</p></div><a class="btn btn-light" href="contact.html">Request an Enquiry →</a></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Manasvi Infotech</h3>
+        <p>Building practical digital solutions through web development, software development.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="mailto:manasviinfotech10@gmail.com">manasviinfotech10@gmail.com</a>
+        <p>India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span data-year>2026</span> Manasvi Infotech. All rights reserved.</div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<script>
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    if (link.getAttribute('data-page') === 'services.html') link.classList.add('active');
+  });
+</script>
+</body>
+</html>

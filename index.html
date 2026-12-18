@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manasvi Infotech provides web development, software development services in India.">
+  <meta name="theme-color" content="#103456">
+  <title>Home | Manasvi Infotech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Manasvi Infotech home">
+      <span class="brand-mark">M</span>
+      <span>MANASVI INFOTECH<small>TECHNOLOGY • INNOVATION • GROWTH</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About Us</a>
+      <a href="services.html" data-page="services.html">Services</a>
+      <a href="careers.html" data-page="careers.html">Careers</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Let's Talk</a>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Your technology partner</div>
+      <h1>Building Digital Solutions for a Better Future</h1>
+      <p>We help businesses move forward with thoughtful web development, custom software solutions.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="contact.html">Discuss Your Project</a>
+        <a class="btn" style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.45)" href="services.html">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="tech-orbit">
+        <span class="float-chip chip-one">WEB DEVELOPMENT</span>
+        <span class="float-chip chip-two">SOFTWARE</span>
+        <div class="tech-core">&lt;/&gt;</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">What we do</div>
+      <h2>Technology that supports your next step</h2>
+      <p>From a strong online presence to custom applications, we focus on useful, reliable and maintainable digital solutions.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="card-icon">⌘</div><h3>Web Development</h3><p>Responsive, user-friendly websites designed to present your business clearly and work across devices.</p><a class="text-link" href="services.html#web">Learn more →</a></article>
+      <article class="card"><div class="card-icon">▣</div><h3>Software Development</h3><p>Custom software solutions shaped around business workflows, requirements and practical goals.</p><a class="text-link" href="services.html#software">Learn more →</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container split">
+    <div class="panel-art" aria-hidden="true"><span>✦</span></div>
+    <div>
+      <div class="eyebrow" style="color:var(--blue)">About Manasvi Infotech</div>
+      <h2>We turn ideas into dependable digital experiences.</h2>
+      <p>Manasvi Infotech is an India-based IT services company focused on helping businesses with web and software development. We value clear communication, thoughtful engineering and solutions that can grow with your needs.</p>
+      <ul class="check-list"><li>Solutions aligned with your requirements</li><li>Focus on quality and maintainability</li><li>Collaborative and transparent communication</li></ul>
+      <a class="btn" href="about.html">Know About Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div><h2>Have an idea or project in mind?</h2><p>Let's talk about how technology can help your business.</p></div>
+      <a class="btn btn-light" href="contact.html">Get in Touch →</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Manasvi Infotech</h3>
+        <p>Building practical digital solutions through web development, software development.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="mailto:manasviinfotech10@gmail.com">manasviinfotech10@gmail.com</a>
+        <p>India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span data-year>2026</span> Manasvi Infotech. All rights reserved.</div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<script>
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    if (link.getAttribute('data-page') === 'index.html') link.classList.add('active');
+  });
+</script>
+</body>
+</html>

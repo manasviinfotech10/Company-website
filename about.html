@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Manasvi Infotech, an India-based IT services company.">
+  <meta name="theme-color" content="#103456">
+  <title>About Us | Manasvi Infotech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Manasvi Infotech home">
+      <span class="brand-mark">M</span>
+      <span>MANASVI INFOTECH<small>TECHNOLOGY • INNOVATION • GROWTH</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About Us</a>
+      <a href="services.html" data-page="services.html">Services</a>
+      <a href="careers.html" data-page="careers.html">Careers</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Let's Talk</a>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="container"><h1>About Manasvi Infotech</h1><p>Technology-led thinking, practical solutions and a commitment to helping businesses grow.</p></div></section>
+<section class="section"><div class="container content-copy">
+  <h2>Who We Are</h2>
+  <p>Manasvi Infotech is an India-based technology services company focused on web development, software development. We work to understand business needs and translate them into useful digital solutions.</p>
+  <p>We believe good technology should be reliable, easy to use and built with a clear understanding of the people who depend on it. Our approach emphasizes communication, thoughtful implementation and continuous improvement.</p>
+  <h3>Our Mission</h3><p>To help businesses use technology effectively by delivering practical, dependable and user-focused digital solutions.</p>
+  <h3>Our Vision</h3><p>To build lasting relationships and become a trusted technology partner for organizations looking to create and improve their digital products.</p>
+  <h3>Our Values</h3>
+  <div class="value-grid">
+    <div class="value"><h3>Quality</h3><p>We aim for clean, maintainable work and careful attention to detail.</p></div>
+    <div class="value"><h3>Transparency</h3><p>We value clear expectations, honest communication and collaboration.</p></div>
+    <div class="value"><h3>Learning</h3><p>We keep improving our skills and adapting to evolving technology.</p></div>
+  </div>
+</div></section>
+<section class="section section-soft"><div class="container"><div class="cta-band"><div><h2>Let's build something meaningful.</h2><p>Tell us what your business is working towards.</p></div><a class="btn btn-light" href="contact.html">Contact Us →</a></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Manasvi Infotech</h3>
+        <p>Building practical digital solutions through web development, software development.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="mailto:manasviinfotech10@gmail.com">manasviinfotech10@gmail.com</a>
+        <p>India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span data-year>2026</span> Manasvi Infotech. All rights reserved.</div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<script>
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    if (link.getAttribute('data-page') === 'about.html') link.classList.add('active');
+  });
+</script>
+</body>
+</html>
